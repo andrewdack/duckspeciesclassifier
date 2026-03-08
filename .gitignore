@@ -1,0 +1,43 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+ENV/
+.venv
+
+# FastAPI
+.env
+*.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# ML Models
+*.pth
+*.h5
+*.pb
+*.onnx
+models/
+checkpoints/
+
+# Datasets
+data/
+datasets/
+*.jpg
+*.png
+*.jpeg
+!static/*.jpg
+!static/*.png
+!static/*.jpeg
